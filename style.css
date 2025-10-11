@@ -38,18 +38,6 @@ nav ul li a:hover {
     color: white;
 }
 
-.contenedorReceta {
-    background-color: chocolate;
-    display:flex; 
-    align-items: center;
-    justify-content: center;
-    font-size: medium;
-    min-height: 200px;
-    border-radius: 8px;
-    padding: 20px;
-    color: white;   
-}
-
 .contenedorReceta img {
     max-width: 200px; 
     height: auto;
